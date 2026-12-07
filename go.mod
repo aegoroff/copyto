@@ -7,7 +7,7 @@ require (
 	github.com/aegoroff/godatastruct v1.6.0
 	github.com/gookit/color v1.6.3
 	github.com/pelletier/go-toml v1.9.5
-	github.com/spf13/afero v1.16.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 )
